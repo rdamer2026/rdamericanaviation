@@ -231,106 +231,113 @@
 
             <!-- TODO: Add action URL (e.g., Formspree / Web3Forms) and method="POST" when ready to go live -->
             <form id="inquiry-form" class="bg-card border border-border rounded-xl p-7 md:p-9 flex flex-col gap-5">
-              <!-- Honeypot spam field -->
-              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px;" />
+            <!-- Web3Forms Configuration -->
+              <input type="hidden" name="access_key" value="24455a4d-5e08-4bcf-9118-f50ed530baf1" />
+              <input type="hidden" name="subject" value="New Maintenance Inquiry — R&D American Aviation" />
+              <input type="hidden" name="from_name" value="R&D American Aviation Website" />
+               <!-- Honeypot Spam Protection -->
+  <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div class="flex flex-col gap-1.5">
-                  <label for="name" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">
-                    Full Name <span class="text-accent">*</span>
-                  </label>
-                  <input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    autocomplete="name"
-                    placeholder="John Smith"
-                    class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
-                  />
-                </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+    <div class="flex flex-col gap-1.5">
+      <label for="name" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">
+        Full Name <span class="text-accent">*</span>
+      </label>
+      <input
+        id="name"
+        name="name"
+        type="text"
+        required
+        autocomplete="name"
+        placeholder="John Smith"
+        class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
+      />
+    </div>
 
-                <div class="flex flex-col gap-1.5">
-                  <label for="email" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">
-                    Email <span class="text-accent">*</span>
-                  </label>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    autocomplete="email"
-                    placeholder="you@example.com"
-                    class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
-                  />
-                </div>
-              </div>
+    <div class="flex flex-col gap-1.5">
+      <label for="email" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">
+        Email <span class="text-accent">*</span>
+      </label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        required
+        autocomplete="email"
+        placeholder="you@example.com"
+        class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
+      />
+    </div>
+  </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div class="flex flex-col gap-1.5">
-                  <label for="phone" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Phone</label>
-                  <input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    autocomplete="tel"
-                    placeholder="(816) 525-5996"
-                    class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
-                  />
-                </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+    <div class="flex flex-col gap-1.5">
+      <label for="phone" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Phone</label>
+      <input
+        id="phone"
+        name="phone"
+        type="tel"
+        autocomplete="tel"
+        placeholder="(816) 525-5996"
+        class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
+      />
+    </div>
 
-                <div class="flex flex-col gap-1.5">
-                  <label for="aircraft" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Aircraft</label>
-                  <input
-                    id="aircraft"
-                    name="aircraft"
-                    type="text"
-                    placeholder="e.g. 2004 Mooney M20M"
-                    class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
-                  />
-                </div>
-              </div>
+    <div class="flex flex-col gap-1.5">
+      <label for="aircraft" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Aircraft</label>
+      <input
+        id="aircraft"
+        name="aircraft"
+        type="text"
+        placeholder="e.g. 2004 Mooney M20M"
+        class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
+      />
+    </div>
+  </div>
 
-              <div class="flex flex-col gap-1.5">
-                <label for="serviceType" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Service Requested</label>
-                <select
-                  id="serviceType"
-                  name="serviceType"
-                  class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
-                >
-                  <option value="">Select a service…</option>
-                  <option value="Annual Inspection">Annual Inspection</option>
-                  <option value="100-Hour Inspection">100-Hour Inspection</option>
-                  <option value="Airframe Maintenance">Airframe Maintenance</option>
-                  <option value="Engine Maintenance">Engine Maintenance</option>
-                  <option value="Avionics">Avionics</option>
-                  <option value="Pre-Buy Inspection">Pre-Buy Inspection</option>
-                  <option value="Other">Other / Not Sure</option>
-                </select>
-              </div>
+  <div class="flex flex-col gap-1.5">
+    <label for="serviceType" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Service Requested</label>
+    <select
+      id="serviceType"
+      name="serviceType"
+      class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary transition"
+    >
+      <option value="">Select a service…</option>
+      <option value="Annual Inspection">Annual Inspection</option>
+      <option value="100-Hour Inspection">100-Hour Inspection</option>
+      <option value="Airframe Maintenance">Airframe Maintenance</option>
+      <option value="Engine Maintenance">Engine Maintenance</option>
+      <option value="Avionics">Avionics</option>
+      <option value="Pre-Buy Inspection">Pre-Buy Inspection</option>
+      <option value="Other">Other / Not Sure</option>
+    </select>
+  </div>
 
-              <div class="flex flex-col gap-1.5">
-                <label for="message" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Details</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  placeholder="Describe what your aircraft needs, any known issues, or questions you have…"
-                  class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition resize-none"
-                ></textarea>
-              </div>
+  <div class="flex flex-col gap-1.5">
+    <label for="message" class="text-xs font-bold tracking-widest uppercase text-muted-foreground">Details</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="5"
+      placeholder="Describe what your aircraft needs, any known issues, or questions you have…"
+      class="w-full rounded-lg border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary transition resize-none"
+    ></textarea>
+  </div>
 
-              <button
-                type="submit"
-                class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent/90 disabled:opacity-60 text-accent-foreground font-bold px-8 py-3.5 rounded-lg transition-colors text-sm tracking-widest uppercase self-start font-heading"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
-                  <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
-                  <path d="m21.854 2.147-10.94 10.939" />
-                </svg>
-                Send Inquiry
-              </button>
-            </form>
+  <!-- Inline Status Banner -->
+  <div id="form-status" class="hidden rounded-lg px-4 py-3 text-sm font-medium" role="status" aria-live="polite"></div>
+
+  <button
+    type="submit"
+    class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent/90 disabled:opacity-60 text-accent-foreground font-bold px-8 py-3.5 rounded-lg transition-colors text-sm tracking-widest uppercase self-start font-heading"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
+      <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+      <path d="m21.854 2.147-10.94 10.939" />
+    </svg>
+    Send Inquiry
+  </button>
+</form>
           </div>
 
         </div>
