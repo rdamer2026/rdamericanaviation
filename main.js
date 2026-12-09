@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const formData = new FormData(inquiryForm);
       const accessKey = formData.get("access_key");
 
-      if (!accessKey || accessKey === "24455a4d-5e08-4bcf-9118-f50ed530baf1") {
+      if (!accessKey || accessKey === "PASTE-YOUR-KEY-HERE") {
         formStatus.textContent =
           "Form setup incomplete: add your Web3Forms access key to contact.html.";
         formStatus.className =
