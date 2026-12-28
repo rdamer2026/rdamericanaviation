@@ -76,10 +76,9 @@
     <!-- Main Nav Bar -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
-        <!-- Logo (TODO: swap src to ./images/logo-horizontal.png) -->
         <a href="index.html" class="flex items-center shrink-0">
           <img
-            src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/logo/horizontal?_v=1796326950001"
+            src="images/logo.png"
             alt="R&amp;D American Aviation LLC"
             class="h-12 md:h-14 w-auto object-contain"
           />
@@ -89,6 +88,7 @@
         <nav aria-label="Main navigation" class="hidden md:flex items-center gap-8">
           <a href="index.html" class="text-sm font-semibold tracking-widest uppercase transition-colors duration-150 text-accent">Home</a>
           <a href="services.html" class="text-sm font-semibold tracking-widest uppercase transition-colors duration-150 text-white/80 hover:text-white">Services</a>
+          <a href="gallery.html" class="text-sm font-semibold tracking-widest uppercase transition-colors duration-150 text-white/80 hover:text-white">Gallery</a>
           <a href="about.html" class="text-sm font-semibold tracking-widest uppercase transition-colors duration-150 text-white/80 hover:text-white">About</a>
           <a href="contact.html" class="text-sm font-semibold tracking-widest uppercase transition-colors duration-150 text-white/80 hover:text-white">Contact</a>
           <a href="contact.html" class="ml-4 px-5 py-2.5 bg-accent text-white text-sm font-bold tracking-widest uppercase rounded hover:bg-accent/90 transition-colors duration-150">
@@ -111,6 +111,7 @@
     <nav id="mobile-menu" class="hidden md:hidden bg-secondary border-t border-white/10 px-4 py-4 flex-col gap-3">
       <a href="index.html" class="block py-2 text-sm font-semibold tracking-widest uppercase text-accent">Home</a>
       <a href="services.html" class="block py-2 text-sm font-semibold tracking-widest uppercase text-white/80 hover:text-white">Services</a>
+      <a href="gallery.html" class="block py-2 text-sm font-semibold tracking-widest uppercase text-white/80 hover:text-white">Gallery</a>
       <a href="about.html" class="block py-2 text-sm font-semibold tracking-widest uppercase text-white/80 hover:text-white">About</a>
       <a href="contact.html" class="block py-2 text-sm font-semibold tracking-widest uppercase text-white/80 hover:text-white">Contact</a>
       <a href="contact.html" class="block mt-2 text-center px-5 py-2.5 bg-accent text-white text-sm font-bold tracking-widest uppercase rounded">
@@ -123,45 +124,80 @@
   <main class="flex-1">
 
     <!-- Hero Section -->
-    <section class="relative min-h-[88vh] flex items-center overflow-hidden">
-      <!-- TODO: swap src to ./images/hero.jpg -->
-      <img
-        src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/pages/home/hero?_v=1796233922895"
-        alt="Aircraft in hangar at R&amp;D American Aviation"
-        class="absolute inset-0 w-full h-full object-cover"
-        loading="eager"
-        width="1920"
-        height="1080"
-      />
-      <div class="absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-black/30 pointer-events-none"></div>
-      <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-accent"></div>
+    <section class="relative min-h-[82vh] flex items-center justify-center overflow-hidden hero-aviation-bg py-16 md:py-20">
+      <!-- Subtle Aviation Heading-Indicator / Compass Dial Overlay -->
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 1000 1000"
+        class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[900px] md:w-[1300px] md:h-[1300px] text-white/[0.08]"
+        fill="none"
+        stroke="currentColor"
+      >
+        <!-- Concentric Range Rings -->
+        <circle cx="500" cy="500" r="445" stroke-width="1.2" />
+        <circle cx="500" cy="500" r="405" stroke-width="1" />
+        <circle cx="500" cy="500" r="325" stroke-width="1" />
+        <circle cx="500" cy="500" r="230" stroke-width="1" />
 
-      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-        <div class="max-w-3xl">
-          <span class="inline-block text-xs font-bold tracking-[0.35em] uppercase text-accent mb-6 border border-accent/40 px-3 py-1.5">
-            Authorized Mooney Service Center — Lee's Summit, MO
-          </span>
+        <!-- Fine 2-Degree Compass Tick Ring -->
+        <circle cx="500" cy="500" r="425" stroke-width="16" stroke-dasharray="1.5 13.34" />
+        <!-- Major 10-Degree Compass Tick Ring -->
+        <circle cx="500" cy="500" r="418" stroke-width="30" stroke-dasharray="2.5 70.45" />
 
-          <h1 class="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold text-white leading-[0.95] mb-4 font-heading">
-            Precision Maintenance.<br />
-            <span class="text-accent">American Standards.</span>
-          </h1>
+        <!-- 30-Degree Radial Azimuth Lines -->
+        <line x1="0" y1="500" x2="1000" y2="500" stroke-width="1" />
+        <line x1="500" y1="0" x2="500" y2="1000" stroke-width="1" />
+        <line x1="0" y1="500" x2="1000" y2="500" stroke-width="1" transform="rotate(30 500 500)" />
+        <line x1="0" y1="500" x2="1000" y2="500" stroke-width="1" transform="rotate(60 500 500)" />
+        <line x1="0" y1="500" x2="1000" y2="500" stroke-width="1" transform="rotate(120 500 500)" />
+        <line x1="0" y1="500" x2="1000" y2="500" stroke-width="1" transform="rotate(150 500 500)" />
+      </svg>
 
-          <p class="mt-6 text-lg sm:text-xl text-white/75 max-w-xl leading-relaxed">
-            Authorized Mooney Service Center and expert MRO for Cirrus, Cessna, Beechcraft, Lancair, Vans, and more — serving Lee's Summit, Missouri.
-          </p>
+      <!-- Edge Vignette -->
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/40"></div>
 
-          <div class="mt-10 flex flex-col sm:flex-row gap-4">
-            <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-accent text-white font-bold tracking-widest uppercase text-sm hover:bg-accent/90 transition-colors duration-150">
-              Request a Quote
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
-                <path d="m9 18 6-6-6-6" />
-              </svg>
-            </a>
-            <a href="services.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/40 text-white font-bold tracking-widest uppercase text-sm hover:border-white hover:bg-white/10 transition-colors duration-150">
-              View Our Services
-            </a>
-          </div>
+      <!-- Centered Hero Content -->
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+        <!-- Centerpiece Emblem with Soft Glow -->
+        <div class="relative mb-6 flex items-center justify-center">
+          <div class="pointer-events-none absolute w-72 h-72 sm:w-80 sm:h-80 rounded-full hero-emblem-glow"></div>
+          <img
+            src="images/logo.png"
+            alt="R&amp;D American Aviation Emblem"
+            class="relative h-48 sm:h-56 md:h-64 w-auto object-contain drop-shadow-[0_14px_28px_rgba(0,0,0,0.55)]"
+            loading="eager"
+          />
+        </div>
+
+        <p class="text-xs sm:text-sm font-bold tracking-[0.28em] uppercase text-[#d6ba8a] mb-4">
+          Authorized Mooney Service Center — Lee's Summit, MO
+        </p>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-wide text-white leading-[1.08] font-heading">
+          Precision Maintenance.<br />
+          <span class="text-accent">American Standards.</span>
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-white/80 max-w-2xl leading-relaxed">
+          Authorized Mooney Service Center and expert MRO for Cirrus, Cessna, Beechcraft, Lancair, Vans, and more — serving Lee's Summit, Missouri.
+        </p>
+
+        <div class="mt-9 flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
+          <a
+            href="contact.html"
+            class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-accent text-white font-bold tracking-widest uppercase text-sm rounded-md hover:bg-accent/90 transition-colors duration-150 shadow-lg"
+          >
+            Request a Quote
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
+              <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+          <a
+            href="services.html"
+            class="inline-flex items-center justify-center gap-2 px-8 py-3.5 border border-white/60 text-white font-bold tracking-widest uppercase text-sm rounded-md hover:border-white hover:bg-white/10 transition-colors duration-150"
+          >
+            View Our Services
+          </a>
         </div>
       </div>
     </section>
@@ -207,7 +243,7 @@
             <div class="relative h-52 overflow-hidden">
               <!-- TODO: swap src to ./images/services-airframe.jpg -->
               <img
-                src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/pages/home/services-airframe?_v=1796233920971"
+                src="images/airframe-work.jpg"
                 alt="Airframe Maintenance"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
@@ -236,7 +272,7 @@
             <div class="relative h-52 overflow-hidden">
               <!-- TODO: swap src to ./images/services-avionics.jpg -->
               <img
-                src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/pages/home/services-avionics?_v=1796233919680"
+                src="images/avionics-work.jpg"
                 alt="Avionics"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
@@ -265,7 +301,7 @@
             <div class="relative h-52 overflow-hidden">
               <!-- TODO: swap src to ./images/services-annual.jpg -->
               <img
-                src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/pages/home/services-airframe?_v=1796233920971"
+                src="images/14cfr43d.jpg"
                 alt="Annual Inspections"
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
@@ -339,7 +375,7 @@
             <div class="relative overflow-hidden">
               <!-- TODO: swap src to ./images/why-us.jpg -->
               <img
-                src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/pages/home/why-us?_v=1796233922873"
+                src="images/richardrv8.png"
                 alt="R&amp;D American Aviation certified mechanics at work"
                 class="w-full h-[480px] object-cover"
                 loading="lazy"
@@ -355,6 +391,107 @@
         </div>
       </div>
     </section>
+
+    <!-- Hangar Photo Gallery Preview -->
+    <section class="py-24 bg-background">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div>
+            <span class="block text-xs font-bold tracking-[0.35em] uppercase text-accent mb-3">Inside the Hangar</span>
+            <h2 class="text-4xl sm:text-5xl font-bold text-primary font-heading">Recent Work</h2>
+            <p class="mt-4 text-muted-foreground max-w-2xl text-lg">
+              Take a look inside our Lee's Summit shop — from Mooney annuals to avionics upgrades and airframe work.
+            </p>
+          </div>
+          <a href="gallery.html" class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-bold tracking-widest uppercase text-xs rounded hover:bg-secondary transition-colors duration-150 self-start md:self-auto shrink-0">
+            View Full Gallery
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Populated automatically with featured items from GALLERY_PHOTOS in main.js -->
+        <div id="gallery-preview-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         TESTIMONIALS SECTION (PRE-BUILT — UNCOMMENT WHEN REAL REVIEWS ARE READY)
+         To activate: remove the opening comment above and closing comment below,
+         then replace the placeholder quotes, names, and aircraft types.
+    =========================================================================
+    <section id="testimonials" class="py-24 bg-muted">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+          <span class="block text-xs font-bold tracking-[0.35em] uppercase text-accent mb-3">Client Reviews</span>
+          <h2 class="text-4xl sm:text-5xl font-bold text-primary font-heading">What Aircraft Owners Say</h2>
+          <p class="mt-4 text-muted-foreground max-w-2xl mx-auto text-lg">
+            Trusted by general aviation pilots across Kansas City and the Midwest.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-background border border-border rounded-xl p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              </div>
+              <p class="text-foreground/85 text-sm leading-relaxed">
+                "REPLACE WITH REAL CUSTOMER QUOTE #1."
+              </p>
+            </div>
+            <div class="border-t border-border pt-4">
+              <div class="font-bold text-primary font-heading text-sm">Customer Name</div>
+              <div class="text-xs tracking-wider uppercase text-muted-foreground mt-0.5">Mooney M20J — Annual Inspection</div>
+            </div>
+          </article>
+
+          <article class="bg-background border border-border rounded-xl p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              </div>
+              <p class="text-foreground/85 text-sm leading-relaxed">
+                "REPLACE WITH REAL CUSTOMER QUOTE #2."
+              </p>
+            </div>
+            <div class="border-t border-border pt-4">
+              <div class="font-bold text-primary font-heading text-sm">Customer Name</div>
+              <div class="text-xs tracking-wider uppercase text-muted-foreground mt-0.5">Cirrus SR22 — Maintenance</div>
+            </div>
+          </article>
+
+          <article class="bg-background border border-border rounded-xl p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex gap-1 text-accent mb-4" aria-label="5 out of 5 stars">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              </div>
+              <p class="text-foreground/85 text-sm leading-relaxed">
+                "REPLACE WITH REAL CUSTOMER QUOTE #3."
+              </p>
+            </div>
+            <div class="border-t border-border pt-4">
+              <div class="font-bold text-primary font-heading text-sm">Customer Name</div>
+              <div class="text-xs tracking-wider uppercase text-muted-foreground mt-0.5">Cessna 182 — Pre-Buy Inspection</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    ========================================================================= -->
 
     <!-- Scheduling CTA Section -->
     <section class="bg-primary py-20">
@@ -384,7 +521,7 @@
                 </div>
                 <div class="flex items-center gap-3">
                   <span class="text-accent font-bold text-sm">Hours:</span>
-                  <span>Mon–Fri 7:00 AM – 5:00 PM</span>
+                  <span>Mon–Fri 8:00 AM – 5:00 PM</span>
                 </div>
               </div>
             </div>
@@ -413,7 +550,7 @@
           <div class="mb-4">
             <!-- TODO: swap src to ./images/logo-horizontal.png -->
             <img
-              src="https://jt92r4eheo.preview.c44.airoapp.ai/airo-assets/images/logo/horizontal?_v=1796326950001"
+              src="images/logo.png"
               alt="R&amp;D American Aviation LLC"
               class="h-16 w-auto object-contain"
             />
@@ -441,6 +578,7 @@
           <ul class="flex flex-col gap-2.5">
             <li><a href="index.html" class="text-white/70 hover:text-white text-sm transition-colors">Home</a></li>
             <li><a href="services.html" class="text-white/70 hover:text-white text-sm transition-colors">Services</a></li>
+            <li><a href="gallery.html" class="text-white/70 hover:text-white text-sm transition-colors">Gallery</a></li>
             <li><a href="about.html" class="text-white/70 hover:text-white text-sm transition-colors">About</a></li>
             <li><a href="contact.html" class="text-white/70 hover:text-white text-sm transition-colors">Contact</a></li>
           </ul>

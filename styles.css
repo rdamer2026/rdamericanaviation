@@ -31,3 +31,22 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
 }
+
+/* Hero Radial Navy Backdrop & Emblem Glow */
+.hero-aviation-bg {
+  background: radial-gradient(
+    circle at 50% 38%,
+    #1c3266 0%,
+    #122147 48%,
+    #0a132b 100%
+  );
+}
+
+.hero-emblem-glow {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(214, 186, 138, 0.1) 35%,
+    rgba(10, 19, 43, 0) 70%
+  );
+}
