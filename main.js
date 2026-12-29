@@ -17,7 +17,7 @@ const GALLERY_PHOTOS = [
     title: "Apprentices Learning The Trade",
     category: "Airframe & Engine",
     caption: "",
-    featured: false,
+    featured: true,
   },
   {
     src: "images/gallery/richard&oscar.jpg",
@@ -31,7 +31,7 @@ const GALLERY_PHOTOS = [
     title: "A Day At The Airport",
     category: "Misc",
     caption: "",
-    featured: true,
+    featured: false,
   },
   {
     src: "images/gallery/tomsplane.jpg",
